@@ -7,10 +7,11 @@ https://github.com/promptsneuro/promptsneuro.github.io/blob/main/banner.webp
 
 ## 🛠 Стек технологий
 
-* **Backend & Automation:** `Python` · `SQL (PostgreSQL / SQLite)` · `REST API` · `Asyncio`
-* **AI & Computer Vision:** `LLM API (OpenAI / Mistral / Ollama)` · `OpenCV` · `Pillow` · `Speech-to-Text / OCR`
-* **Web & UI/UX:** `HTML5` · `CSS3` · `JavaScript` · `PHP / WordPress` · `Figma` · `Web Accessibility (WCAG)`
-* **Инструменты:** `Git` · `Linux / CLI` · `Docker (базово)`
+* **Backend & Automation:** `Python (ООП, Asyncio, Aiogram / Telegram Bot API)` · `PHP` · `SQL (PostgreSQL, MySQL, SQLite)` · `REST API` · `проектирование БД` · `ACID-транзакции`
+* **AI & Computer Vision:** `n8n` · `Make` · `LLM API (OpenAI / Mistral / Ollama)` · `OpenCV` · `Pillow` · `Speech-to-Text / OCR`
+* **Web & UI/UX:** `HTML5` · `CSS3` · `JavaScript` · `PHP / WordPress` · `Figma` · `Web Accessibility (WCAG)` `Responsive Design (Адаптивная вёрстка)`
+* **Инструменты:** `Git` · `Github` · `Linux / CLI` · `Docker (базово)`
+
 
 ---
 
