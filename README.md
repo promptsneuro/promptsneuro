@@ -12,6 +12,18 @@
 
 ---
 
+## 💻 Кодинг и автоматизация (Backend & AI)
+
+| Проект | Описание | Стек |
+| :--- | :--- | :--- |
+| **[Über Access Control (УберСКУД)](https://github.com/promptsneuro/uber-skud)** | Система контроля доступа: MVC-архитектура, ролевой доступ, журнал проходов, распознавание голоса, тесты и CI (Jenkins). | `Python` `PyQt6` `SQLAlchemy` `SQLite` `pytest` `Jenkins` |
+| **[Image Toolkit](https://github.com/promptsneuro/image-toolkit)** | Пакетная обработка изображений: конвертация PNG→JPG, ресайз, вырезание по бинарной маске, генерация полного набора favicon/PNG/WebP. | `Python` `Pillow` `OpenCV` `CustomTkinter` |
+| **[Video Utils](https://github.com/promptsneuro/video-utils)** | Загрузчик видео с YouTube с выбором качества и вшивание субтитров через FFmpeg. | `Python` `pytubefix` `FFmpeg` |
+| **[Parsers](https://github.com/promptsneuro/parsers)** | Парсер контактов YouTube-каналов (Discord/Telegram) и тегов Steam по жанру с сохранением в память. | `Python` `Requests` `BeautifulSoup4` |
+| **[Wheels of Steel](https://github.com/promptsneuro/wheels-of-steel)** | GUI-генератор квитанций автосервиса «Колёса Стали»: валидация полей и фирменный PNG-документ. | `Python` `CustomTkinter` `Pillow` |
+
+---
+
 ## 🎨 Веб JS разработка и UI/UX-дизайн
 
 | Проект | Описание | Стек |
